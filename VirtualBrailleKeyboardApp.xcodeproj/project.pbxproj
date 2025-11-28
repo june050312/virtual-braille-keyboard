@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BDF87B372E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BDF87B302E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BDF87B102E49A590006CEEA3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +25,45 @@
 			remoteGlobalIDString = BDF87B002E49A58F006CEEA3;
 			remoteInfo = VirtualBrailleKeyboardApp;
 		};
+		BDF87B352E49A5B9006CEEA3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BDF87AF92E49A58F006CEEA3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDF87B2F2E49A5B9006CEEA3;
+			remoteInfo = VirtualBrailleKeyboard;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BDF87B3C2E49A5B9006CEEA3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BDF87B372E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		BDF87B012E49A58F006CEEA3 /* VirtualBrailleKeyboardApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VirtualBrailleKeyboardApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BDF87B0F2E49A590006CEEA3 /* VirtualBrailleKeyboardAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VirtualBrailleKeyboardAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BDF87B192E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VirtualBrailleKeyboardAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDF87B302E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VirtualBrailleKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BDF87B382E49A5B9006CEEA3 /* Exceptions for "VirtualBrailleKeyboard" folder in "VirtualBrailleKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BDF87B2F2E49A5B9006CEEA3 /* VirtualBrailleKeyboard */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BDF87B032E49A58F006CEEA3 /* VirtualBrailleKeyboardApp */ = {
@@ -43,6 +79,14 @@
 		BDF87B1C2E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = VirtualBrailleKeyboardAppUITests;
+			sourceTree = "<group>";
+		};
+		BDF87B312E49A5B9006CEEA3 /* VirtualBrailleKeyboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BDF87B382E49A5B9006CEEA3 /* Exceptions for "VirtualBrailleKeyboard" folder in "VirtualBrailleKeyboard" target */,
+			);
+			path = VirtualBrailleKeyboard;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +113,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		BDF87B2D2E49A5B9006CEEA3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +129,7 @@
 				BDF87B032E49A58F006CEEA3 /* VirtualBrailleKeyboardApp */,
 				BDF87B122E49A590006CEEA3 /* VirtualBrailleKeyboardAppTests */,
 				BDF87B1C2E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests */,
+				BDF87B312E49A5B9006CEEA3 /* VirtualBrailleKeyboard */,
 				BDF87B022E49A58F006CEEA3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +140,7 @@
 				BDF87B012E49A58F006CEEA3 /* VirtualBrailleKeyboardApp.app */,
 				BDF87B0F2E49A590006CEEA3 /* VirtualBrailleKeyboardAppTests.xctest */,
 				BDF87B192E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests.xctest */,
+				BDF87B302E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,10 +155,12 @@
 				BDF87AFD2E49A58F006CEEA3 /* Sources */,
 				BDF87AFE2E49A58F006CEEA3 /* Frameworks */,
 				BDF87AFF2E49A58F006CEEA3 /* Resources */,
+				BDF87B3C2E49A5B9006CEEA3 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				BDF87B362E49A5B9006CEEA3 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				BDF87B032E49A58F006CEEA3 /* VirtualBrailleKeyboardApp */,
@@ -163,6 +218,28 @@
 			productReference = BDF87B192E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		BDF87B2F2E49A5B9006CEEA3 /* VirtualBrailleKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDF87B392E49A5B9006CEEA3 /* Build configuration list for PBXNativeTarget "VirtualBrailleKeyboard" */;
+			buildPhases = (
+				BDF87B2C2E49A5B9006CEEA3 /* Sources */,
+				BDF87B2D2E49A5B9006CEEA3 /* Frameworks */,
+				BDF87B2E2E49A5B9006CEEA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BDF87B312E49A5B9006CEEA3 /* VirtualBrailleKeyboard */,
+			);
+			name = VirtualBrailleKeyboard;
+			packageProductDependencies = (
+			);
+			productName = VirtualBrailleKeyboard;
+			productReference = BDF87B302E49A5B9006CEEA3 /* VirtualBrailleKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +261,9 @@
 						CreatedOnToolsVersion = 16.4;
 						TestTargetID = BDF87B002E49A58F006CEEA3;
 					};
+					BDF87B2F2E49A5B9006CEEA3 = {
+						CreatedOnToolsVersion = 16.4;
+					};
 				};
 			};
 			buildConfigurationList = BDF87AFC2E49A58F006CEEA3 /* Build configuration list for PBXProject "VirtualBrailleKeyboardApp" */;
@@ -203,6 +283,7 @@
 				BDF87B002E49A58F006CEEA3 /* VirtualBrailleKeyboardApp */,
 				BDF87B0E2E49A590006CEEA3 /* VirtualBrailleKeyboardAppTests */,
 				BDF87B182E49A591006CEEA3 /* VirtualBrailleKeyboardAppUITests */,
+				BDF87B2F2E49A5B9006CEEA3 /* VirtualBrailleKeyboard */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +304,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		BDF87B172E49A591006CEEA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDF87B2E2E49A5B9006CEEA3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +341,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		BDF87B2C2E49A5B9006CEEA3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +360,11 @@
 			isa = PBXTargetDependency;
 			target = BDF87B002E49A58F006CEEA3 /* VirtualBrailleKeyboardApp */;
 			targetProxy = BDF87B1A2E49A591006CEEA3 /* PBXContainerItemProxy */;
+		};
+		BDF87B362E49A5B9006CEEA3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDF87B2F2E49A5B9006CEEA3 /* VirtualBrailleKeyboard */;
+			targetProxy = BDF87B352E49A5B9006CEEA3 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -553,6 +653,61 @@
 			};
 			name = Release;
 		};
+		BDF87B3A2E49A5B9006CEEA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R6N489RVZ8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VirtualBrailleKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VirtualBrailleKeyboard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.VirtualBrailleKeyboardApp.VirtualBrailleKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BDF87B3B2E49A5B9006CEEA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R6N489RVZ8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VirtualBrailleKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VirtualBrailleKeyboard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.VirtualBrailleKeyboardApp.VirtualBrailleKeyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -588,6 +743,15 @@
 			buildConfigurations = (
 				BDF87B2A2E49A591006CEEA3 /* Debug */,
 				BDF87B2B2E49A591006CEEA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BDF87B392E49A5B9006CEEA3 /* Build configuration list for PBXNativeTarget "VirtualBrailleKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDF87B3A2E49A5B9006CEEA3 /* Debug */,
+				BDF87B3B2E49A5B9006CEEA3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
